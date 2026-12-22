@@ -29,13 +29,13 @@ class SpaceInvadersController(arcade.Window):
     self.my_view.draw()
 
   def on_update(self, delta_time: float):
-    move_dir = 0
+    vliegtuig_plaats = 0
     if self.left_pressed:
-      move_dir -= 1
+      vliegtuig_plaats -= 1
     if self.right_pressed:
-      move_dir += 1
+      vliegtuig_plaats += 1
 
-    self.my_model.update(delta_time, move_dir)
+    self.my_model.update(delta_time, vliegtuig_plaats)
 
   def on_key_press(self, key: int, modifiers: int):
     if key == arcade.key.LEFT:
